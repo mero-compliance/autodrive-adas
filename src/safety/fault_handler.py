@@ -53,7 +53,7 @@ class FaultHandler:
     within 50ms upon detection of any critical fault.
     """
     
-    MAX_FAILSAFE_TRANSITION_MS = 50  # Per REQ-005
+    MAX_FAILSAFE_TRANSITION_MS = 40  # Per REQ-005
     
     def __init__(self, config: Optional[FailSafeConfig] = None):
         self.state = SystemState.NORMAL
